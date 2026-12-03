@@ -1,6 +1,6 @@
 # GDG on Campus CIC · Data Science & AI Track
 
-Hi, I'm Mohamed Osman, a 4.5 engineering  student at the AASTMT.
+Hi, I'm Mohamed Osman, a year 4.5 engineering  student at the AASTMT.
 This repository holds my work from the GDG on Campus CIC Data Science & AI track (2026–27):
 from Python basics to data analysis, machine learning, deep learning and LLM apps.
 
